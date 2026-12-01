@@ -600,6 +600,29 @@ button{font-family:inherit}
 </div>
 </div>
 
+<!-- FREE AUDIT -->
+<section id="free-audit" style="padding: 72px 0; background: #0A1020">
+<div style="max-width: 1100px; margin: 0 auto; padding: 0 24px">
+<div style="background: linear-gradient(135deg, #121B35 0%, #0F1830 100%); border: 1px solid #26304A; border-radius: 24px; padding: clamp(28px, 5vw, 56px); display: flex; flex-wrap: wrap; gap: 36px; align-items: center">
+<div style="flex: 1 1 320px; min-width: 0">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #22D3B7">Free offer</div>
+<h2 style="margin: 10px 0 14px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.15; letter-spacing: -0.02em; color: #FFFFFF; text-wrap: balance">Get a free SEO audit of your website</h2>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.6; color: #B4C0DC">Send me your website address. I will check technical health, on-page SEO, local visibility and how ready your site is for AI search, then reply with the three fixes that matter most.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 15px; color: #D4DCF0">
+<li>&#10003; Technical and indexing check</li><li>&#10003; Keyword and content gaps</li><li>&#10003; AEO / GEO readiness for AI answers</li></ul>
+</div>
+<form id="audit-form" action="https://api.web3forms.com/submit" method="POST" style="flex: 1 1 320px; min-width: 0; display: grid; gap: 12px">
+<input type="hidden" name="access_key" value="395e67d6-0ddf-443e-88bc-3121199165ce">
+<input type="hidden" name="subject" value="Free SEO audit request">
+<input type="hidden" name="from_name" value="Portfolio website - audit request">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+<input name="name" required placeholder="Your name" aria-label="Your name" style="background:#0A1020;border:1px solid #38456A;border-radius:12px;padding:14px 16px;color:#fff;font-size:16px;font-family:inherit;min-height:48px">
+<input name="email" type="email" required placeholder="Your email" aria-label="Your email" style="background:#0A1020;border:1px solid #38456A;border-radius:12px;padding:14px 16px;color:#fff;font-size:16px;font-family:inherit;min-height:48px">
+<input name="website" required placeholder="Your website, e.g. example.com" aria-label="Your website" style="background:#0A1020;border:1px solid #38456A;border-radius:12px;padding:14px 16px;color:#fff;font-size:16px;font-family:inherit;min-height:48px">
+<button type="submit" style="background:#4F6BFF;color:#fff;border:0;border-radius:999px;padding:14px 24px;font-size:16px;font-weight:600;min-height:48px;cursor:pointer;font-family:inherit">Request my free audit</button>
+<div id="audit-status" role="status" aria-live="polite" style="font-size:15px;min-height:1.5em"></div>
+</form>
+</div></div></section>
 <!-- FAQ -->
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; box-sizing: border-box">
 <section style="padding: 88px 0; display: flex; flex-wrap: wrap; gap: 40px 64px">
@@ -715,7 +738,7 @@ button{font-family:inherit}
 
 
 </div>
-
+<a href="https://wa.me/8801322964553?text=Hi%20Najmul%2C%20I%20found%20your%20website%20and%20need%20help%20with%20SEO." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" style="position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:8px;background:#25D366;color:#fff;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:15px;padding:12px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.32A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .78.8-2.92-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.3-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.66.3-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.12.16 1.73 2.64 4.2 3.7 1.57.68 2.18.73 2.97.62.48-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.16-.48-.28z"/></svg><span>WhatsApp</span></a>
 <script>
 (function () {
   var ON = "font-weight: 600; font-size: 15px; padding: 11px 24px; border-radius: 999px; min-height: 44px; background: #4F6BFF; color: #FFFFFF; border: 1px solid #4F6BFF;", OFF = "font-weight: 600; font-size: 15px; padding: 11px 24px; border-radius: 999px; min-height: 44px; background: transparent; color: #D4DCF0; border: 1px solid #38456A;";
@@ -779,6 +802,24 @@ button{font-family:inherit}
     }, { threshold: 0.4 });
     nums.forEach(function (n) { io.observe(n); });
   }
+})();
+</script>
+
+<script>
+(function () {
+  var f = document.getElementById('audit-form'); if (!f) return;
+  var b = f.querySelector('button'), st = document.getElementById('audit-status');
+  f.addEventListener('submit', function (e) {
+    e.preventDefault(); var l = b.textContent; b.disabled = true; b.textContent = 'Sending...'; st.textContent = '';
+    fetch('https://api.web3forms.com/submit', {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(Object.fromEntries(new FormData(f)))})
+    .then(function (r) { return r.json(); }).then(function (j) {
+      if (!j.success) throw 0; f.reset(); st.style.color = '#22D3B7';
+      st.textContent = 'Thank you! I will review your site and email you within 2 working days.';
+    }).catch(function () {
+      st.style.color = '#FF9A8A';
+      st.innerHTML = 'Sorry, it could not be sent. Please email <a href="mailto:najmulislamseyam344@gmail.com" style="color:#7C93FF">najmulislamseyam344@gmail.com</a>.';
+    }).finally(function () { b.disabled = false; b.textContent = l; });
+  });
 })();
 </script>
 </body>
