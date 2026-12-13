@@ -7,12 +7,12 @@
 <meta name="description" content="How local SEO and refined paid search lifted direct bookings by 56% for Riverside Hotel.">
 <meta name="theme-color" content="#0A1020">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="canonical" href="https://najmulislamseyam.github.io/case-riverside-hotel.html">
+<link rel="canonical" href="https://najmulislamseyam.github.io/case-riverside-hotel">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Najmul Islam Seyam">
 <meta property="og:title" content="Increasing direct bookings for Riverside Hotel | Najmul Islam Seyam">
 <meta property="og:description" content="How local SEO and refined paid search lifted direct bookings by 56% for Riverside Hotel.">
-<meta property="og:url" content="https://najmulislamseyam.github.io/case-riverside-hotel.html">
+<meta property="og:url" content="https://najmulislamseyam.github.io/case-riverside-hotel">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Increasing direct bookings for Riverside Hotel | Najmul Islam Seyam">
 <meta name="twitter:description" content="How local SEO and refined paid search lifted direct bookings by 56% for Riverside Hotel.">
@@ -48,9 +48,75 @@ body{background:#0A1020}
 .tabhide{display:none!important}
 button{font-family:inherit}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+
+#intro{position:fixed;inset:0;z-index:300;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:radial-gradient(900px 500px at 50% 40%,#16224A 0%,#070B16 70%);animation:introout .9s cubic-bezier(.77,0,.18,1) 2.5s forwards}
+.nointro #intro{display:none}
+#intro svg{width:92px;height:92px;overflow:visible}
+#intro .hex{fill:rgba(79,107,255,.12);stroke:url(#ig);stroke-width:2.4;stroke-linejoin:round;stroke-dasharray:190;stroke-dashoffset:190;animation:draw 1.1s ease-out .15s forwards,hexfill .6s ease 1s forwards;fill-opacity:0}
+#intro .nn{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:80;stroke-dashoffset:80;animation:draw .8s ease-out .9s forwards}
+#intro .nm{display:flex;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(26px,5vw,44px);letter-spacing:-.02em;color:#fff;white-space:pre}
+#intro .nm span{opacity:0;transform:translateY(18px);filter:blur(6px);animation:letter .55s cubic-bezier(.2,.7,.2,1) forwards}
+#intro .tg{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:#7C93FF;opacity:0;animation:fadeup .6s ease 1.7s forwards}
+#intro .bar{width:160px;height:2px;border-radius:2px;background:#1E2A4D;overflow:hidden}
+#intro .bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#4F6BFF,#22D3B7,#FFB84D);transform:scaleX(0);transform-origin:left;animation:load 2.2s cubic-bezier(.5,0,.2,1) .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes hexfill{to{fill-opacity:1}}
+@keyframes letter{to{opacity:1;transform:none;filter:none}}
+@keyframes fadeup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes load{to{transform:scaleX(1)}}
+@keyframes introout{to{transform:translateY(-100%);visibility:hidden}}
+.intro-on .fx,.intro-on .rotin{animation-play-state:paused!important}
+@keyframes pagein{from{opacity:0}to{opacity:1}}
+body{animation:pagein .55s ease both}
+html.leaving body{opacity:0;transition:opacity .22s ease}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.rv.rl{transform:translateX(-40px)}.rv.rr{transform:translateX(40px)}
+.rv.rl.in,.rv.rr.in{transform:none}
+.spot{position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--mx,70%) var(--my,30%),rgba(124,147,255,.16),transparent 60%);transition:opacity .3s}
+.tilt{transition:transform .25s ease-out;will-change:transform}
+.aurora{position:absolute;inset:-20%;pointer-events:none;opacity:.55;background:conic-gradient(from 0deg at 50% 50%,rgba(79,107,255,.20),rgba(34,211,183,.14),rgba(255,184,77,.10),rgba(79,107,255,.20));filter:blur(90px);animation:spin 38s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+h2{position:relative}
+.hl{background:linear-gradient(90deg,#7C93FF,#22D3B7,#FFB84D,#7C93FF);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:250% 0}}
+a.btn,a.btn2{position:relative;overflow:hidden}
+a.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:sweep 3.8s ease-in-out 3s infinite}
+@keyframes sweep{0%{left:-60%}35%,100%{left:140%}}
+
+.navbtn{display:none;align-items:center;justify-content:center;width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid #38456A;cursor:pointer;padding:0}
+.navbtn i,.navbtn i::before,.navbtn i::after{display:block;width:20px;height:2px;border-radius:2px;background:#fff;transition:transform .25s,opacity .2s;content:"";position:relative}
+.navbtn i::before{position:absolute;top:-6px}.navbtn i::after{position:absolute;top:6px}
+header.open .navbtn i{background:transparent}
+header.open .navbtn i::before{transform:translateY(6px) rotate(45deg)}
+header.open .navbtn i::after{transform:translateY(-6px) rotate(-45deg)}
+@media (max-width:760px){
+ div[style*="padding: 0 32px"]{padding-left:20px!important;padding-right:20px!important}
+ div[style*="padding: 0 32px"] div[style*="padding: 0 32px"]{padding-left:0!important;padding-right:0!important}
+ header{flex-wrap:wrap!important;gap:0 12px!important}
+ .navbtn{display:flex}
+ header nav{display:none!important;width:100%;flex-direction:column;align-items:stretch!important;gap:4px!important;padding:10px 0 16px}
+ header.open nav{display:flex!important;animation:fadeup .3s ease both}
+ header nav a{padding:14px 16px!important;font-size:17px!important;margin-left:0!important;text-align:left}
+ header nav a:last-child{text-align:center}
+ section{padding-top:56px!important;padding-bottom:56px!important}
+ h1{font-size:clamp(34px,10vw,48px)!important}
+ h2{font-size:clamp(26px,7.4vw,36px)!important}
+ .wa{padding:14px!important;right:14px!important;bottom:14px!important}.wa span{display:none}
+ #intro svg{width:76px;height:76px}
+}
+
+.totop{position:fixed;left:16px;bottom:16px;z-index:60;width:48px;height:48px;border-radius:50%;border:0;padding:0;cursor:pointer;background:rgba(10,16,32,.85);backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.4);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop svg{width:48px;height:48px;display:block}
+h2::after{content:"";display:block;height:3px;width:0;margin-top:14px;border-radius:3px;background:linear-gradient(90deg,#4F6BFF,#22D3B7,#FFB84D);transition:width .9s cubic-bezier(.2,.7,.2,1) .2s}
+h2.h2in::after{width:72px}
+#free-audit h2::after,footer h2::after{display:none}
+@media (prefers-reduced-motion: reduce){#intro{display:none}body{animation:none}.rv{opacity:1!important;transform:none!important;transition:none!important}.aurora,.hl,a.btn::after{animation:none!important}}
 </style>
 </head>
 <body>
+<div id="intro" aria-hidden="true"><svg viewBox="0 0 64 64"><defs><linearGradient id="ig" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F6BFF"/><stop offset="1" stop-color="#22D3B7"/></linearGradient></defs><path class="hex" d="M32 3L58 18V46L32 61L6 46V18Z"/><path class="nn" d="M22 44V21l20 22V20"/></svg><div class="nm"><span style="animation-delay:0.90s">N</span><span style="animation-delay:0.95s">a</span><span style="animation-delay:0.99s">j</span><span style="animation-delay:1.04s">m</span><span style="animation-delay:1.08s">u</span><span style="animation-delay:1.12s">l</span><span style="animation-delay:1.17s"> </span><span style="animation-delay:1.22s">I</span><span style="animation-delay:1.26s">s</span><span style="animation-delay:1.30s">l</span><span style="animation-delay:1.35s">a</span><span style="animation-delay:1.40s">m</span><span style="animation-delay:1.44s"> </span><span style="animation-delay:1.48s">S</span><span style="animation-delay:1.53s">e</span><span style="animation-delay:1.57s">y</span><span style="animation-delay:1.62s">a</span><span style="animation-delay:1.67s">m</span></div><div class="tg">SEO &middot; AEO &middot; GEO</div><div class="bar"><i></i></div></div><script>(function(){var d=document.documentElement;try{if(sessionStorage.getItem("intro")||(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)){d.classList.add("nointro");return}sessionStorage.setItem("intro","1")}catch(e){}d.classList.add("intro-on");setTimeout(function(){d.classList.remove("intro-on")},2300);var i=document.getElementById("intro");setTimeout(function(){if(i)i.style.display="none"},3500)})();</script>
 <div style="background: #0A1020; color: #E9EEFB; font-family: 'Inter', system-ui, sans-serif; font-size: 17px; line-height: 1.65; width: 100%; box-sizing: border-box; overflow-x: clip">
 <div style="position: relative; overflow: hidden; background: radial-gradient(1000px 440px at 85% -20%, #16224A 0%, #0A1020 65%)">
 <div class="blob" style="position: absolute; width: 460px; height: 460px; left: -140px; top: 60px; border-radius: 50%; background: radial-gradient(circle, rgba(255,154,138,.22), rgba(255,154,138,0) 65%); pointer-events: none"></div>
@@ -60,16 +126,16 @@ button{font-family:inherit}
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; box-sizing: border-box">
 <div class="sp" style="position: fixed; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #4F6BFF, #22D3B7, #FFB84D); z-index: 100; pointer-events: none"></div>
 <header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding: 18px 0">
-<a href="index.html" style="display: flex; align-items: center; gap: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #FFFFFF; text-decoration: none; padding: 8px 0">
+<a href="/" style="display: flex; align-items: center; gap: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #FFFFFF; text-decoration: none; padding: 8px 0">
 <svg width="36" height="36" viewBox="0 0 64 64" role="img" aria-label="Najmul Islam Seyam logo" style="flex: none"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F6BFF"/><stop offset="1" stop-color="#22D3B7"/></linearGradient></defs><path d="M32 2L58 17V47L32 62L6 47V17Z" fill="url(#lg)"/><path d="M32 7.5L53 19.5V44.5L32 56.5L11 44.5V19.5Z" fill="none" stroke="#0A1020" stroke-opacity=".28" stroke-width="1.6"/><path d="M22 44V21L42 44V21" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="miter"/></svg>Najmul Islam Seyam</a>
 <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 4px">
-<a href="index.html" style="text-decoration: none; font-weight: 500; font-size: 15px; padding: 10px 14px; border-radius: 999px; color: #B4C0DC; background: transparent;">Home</a>
-<a href="case-studies.html" style="text-decoration: none; font-weight: 500; font-size: 15px; padding: 10px 14px; border-radius: 999px; color: #FFFFFF; background: rgba(255,255,255,.1);" aria-current="page">Case studies</a>
-<a href="index.html#services" style="text-decoration: none; font-weight: 500; font-size: 15px; padding: 10px 14px; border-radius: 999px; color: #B4C0DC; background: transparent;">Services</a>
-<a href="about.html" style="text-decoration: none; font-weight: 500; font-size: 15px; padding: 10px 14px; border-radius: 999px; color: #B4C0DC; background: transparent;">About me</a>
-<a href="blog.html" style="text-decoration: none; font-weight: 500; font-size: 15px; padding: 10px 14px; border-radius: 999px; color: #B4C0DC; background: transparent;">Blog</a>
+<a href="/" style="text-decoration: none; font-weight: 500; font-size: 15px; padding: 10px 14px; border-radius: 999px; color: #B4C0DC; background: transparent;">Home</a>
+<a href="/case-studies" style="text-decoration: none; font-weight: 500; font-size: 15px; padding: 10px 14px; border-radius: 999px; color: #FFFFFF; background: rgba(255,255,255,.1);" aria-current="page">Case studies</a>
+<a href="/#services" style="text-decoration: none; font-weight: 500; font-size: 15px; padding: 10px 14px; border-radius: 999px; color: #B4C0DC; background: transparent;">Services</a>
+<a href="/about" style="text-decoration: none; font-weight: 500; font-size: 15px; padding: 10px 14px; border-radius: 999px; color: #B4C0DC; background: transparent;">About me</a>
+<a href="/blog" style="text-decoration: none; font-weight: 500; font-size: 15px; padding: 10px 14px; border-radius: 999px; color: #B4C0DC; background: transparent;">Blog</a>
 
-<a href="contact.html" style="color: #FFFFFF; background: #4F6BFF; text-decoration: none; font-weight: 600; font-size: 15px; padding: 10px 22px; border-radius: 999px; margin-left: 8px">Work with me</a>
+<a href="/contact" style="color: #FFFFFF; background: #4F6BFF; text-decoration: none; font-weight: 600; font-size: 15px; padding: 10px 22px; border-radius: 999px; margin-left: 8px">Work with me</a>
 </nav>
 </header>
 </div>
@@ -77,7 +143,7 @@ button{font-family:inherit}
 
 <section style="padding: 40px 0 72px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: flex-end">
 <div style="flex: 1.4 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<a class="fx d1" href="case-studies.html" style="align-self: flex-start; color: #B4C0DC; text-decoration: none; font-size: 15px; padding: 8px 0">← All case studies</a>
+<a class="fx d1" href="/case-studies" style="align-self: flex-start; color: #B4C0DC; text-decoration: none; font-size: 15px; padding: 8px 0">← All case studies</a>
 <span class="fx d1" style="align-self: flex-start; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 500; color: #A9B9FF; background: rgba(79,107,255,.16); padding: 4px 14px; border-radius: 999px">Local SEO</span>
 <h1 class="fx d2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(36px, 5vw, 60px); line-height: 1.06; letter-spacing: -0.03em; color: #FFFFFF; text-wrap: balance">Increasing direct bookings for Riverside Hotel</h1>
 <p class="fx d3" style="margin: 0; font-size: 19px; color: #B4C0DC; max-width: 600px">56% more direct bookings with targeted Google Ads and optimized local search.</p>
@@ -147,11 +213,11 @@ button{font-family:inherit}
 </section>
 
 <section style="padding: 56px 0 96px; display: flex; flex-wrap: wrap; gap: 20px">
-<a class="dlift lift" href="case-protech-systems.html" style="flex: 1 1 320px; min-width: 0; background: #121B35; border: 1px solid #26304A; border-radius: 20px; padding: 26px; text-decoration: none; color: #E9EEFB; display: flex; flex-direction: column; gap: 6px">
+<a class="dlift lift" href="/case-protech-systems" style="flex: 1 1 320px; min-width: 0; background: #121B35; border: 1px solid #26304A; border-radius: 20px; padding: 26px; text-decoration: none; color: #E9EEFB; display: flex; flex-direction: column; gap: 6px">
 <span style="font-size: 14px; color: #9AA7C4">← Previous</span>
 <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; color: #FFFFFF">Improving lead quality for ProTech Systems</span>
 </a>
-<a class="dlift lift" href="case-studies.html" style="flex: 1 1 320px; min-width: 0; background: #121B35; border: 1px solid #26304A; border-radius: 20px; padding: 26px; text-decoration: none; color: #E9EEFB; display: flex; flex-direction: column; gap: 6px; text-align: right">
+<a class="dlift lift" href="/case-studies" style="flex: 1 1 320px; min-width: 0; background: #121B35; border: 1px solid #26304A; border-radius: 20px; padding: 26px; text-decoration: none; color: #E9EEFB; display: flex; flex-direction: column; gap: 6px; text-align: right">
 <span style="font-size: 14px; color: #9AA7C4">Back →</span>
 <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; color: #FFFFFF">All case studies</span>
 </a>
@@ -169,7 +235,7 @@ button{font-family:inherit}
 <div style="color: #DCE4FF; font-size: 18px; max-width: 540px">Send me your site link and your main goal. I'll reply with a short list of what is holding you back and which fixes will pay off first.</div>
 </div>
 <div style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
-<a href="contact.html" style="color: #0A1020; background: #FFFFFF; text-decoration: none; font-weight: 600; padding: 15px 32px; border-radius: 999px">Get in touch</a>
+<a href="/contact" style="color: #0A1020; background: #FFFFFF; text-decoration: none; font-weight: 600; padding: 15px 32px; border-radius: 999px">Get in touch</a>
 <div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #FFFFFF; word-break: break-word">najmulislamseyam344@gmail.com</div>
 </div>
 </div>
@@ -181,24 +247,24 @@ button{font-family:inherit}
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; box-sizing: border-box">
 <div style="display: flex; flex-wrap: wrap; gap: 40px 64px; padding: 64px 0 40px">
 <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<a href="index.html" style="display: flex; align-items: center; gap: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #FFFFFF; text-decoration: none">
+<a href="/" style="display: flex; align-items: center; gap: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #FFFFFF; text-decoration: none">
 <svg width="36" height="36" viewBox="0 0 64 64" role="img" aria-label="Najmul Islam Seyam logo" style="flex: none"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F6BFF"/><stop offset="1" stop-color="#22D3B7"/></linearGradient></defs><path d="M32 2L58 17V47L32 62L6 47V17Z" fill="url(#lg)"/><path d="M32 7.5L53 19.5V44.5L32 56.5L11 44.5V19.5Z" fill="none" stroke="#0A1020" stroke-opacity=".28" stroke-width="1.6"/><path d="M22 44V21L42 44V21" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="miter"/></svg>Najmul Islam Seyam</a>
 <div style="max-width: 340px">SEO specialist helping businesses dominate Google with data-driven, conversion-focused SEO, and get found in AI search.</div>
 <a href="mailto:najmulislamseyam344@gmail.com" style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #D4DCF0; text-decoration: none; word-break: break-word">najmulislamseyam344@gmail.com</a>
 </div>
 <div style="flex: 1 1 150px; min-width: 0; display: flex; flex-direction: column; gap: 2px">
 <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #7C93FF; padding-bottom: 8px">Quick links</div>
-<a href="index.html" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">Home</a>
-<a href="case-studies.html" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">Case studies</a>
-<a href="index.html" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">Services</a>
-<a href="about.html" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">About me</a>
-<a href="blog.html" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">Blog</a>
-<a href="contact.html" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">Contact</a>
+<a href="/" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">Home</a>
+<a href="/case-studies" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">Case studies</a>
+<a href="/" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">Services</a>
+<a href="/about" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">About me</a>
+<a href="/blog" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">Blog</a>
+<a href="/contact" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">Contact</a>
 </div>
 <div style="flex: 1 1 150px; min-width: 0; display: flex; flex-direction: column; gap: 2px">
 <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #7C93FF; padding-bottom: 8px">Legal</div>
-<a href="privacy.html" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">Privacy Policy</a>
-<a href="terms.html" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">Terms and Conditions</a>
+<a href="/privacy" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">Privacy Policy</a>
+<a href="/terms" style="color: #9AA7C4; text-decoration: none; padding: 6px 0">Terms and Conditions</a>
 </div>
 <div style="flex: 1 1 150px; min-width: 0; display: flex; flex-direction: column; gap: 2px">
 <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #7C93FF; padding-bottom: 8px">Social</div>
@@ -213,5 +279,119 @@ button{font-family:inherit}
 </div>
 
 </div>
-<style>body{padding-bottom:64px}</style><a href="https://wa.me/8801322964553?text=Hi%20Najmul%2C%20I%20found%20your%20website%20and%20need%20help%20with%20SEO." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" style="position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:8px;background:#25D366;color:#fff;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:15px;padding:12px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.32A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .78.8-2.92-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.3-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.66.3-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.12.16 1.73 2.64 4.2 3.7 1.57.68 2.18.73 2.97.62.48-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.16-.48-.28z"/></svg><span>WhatsApp</span></a></body>
+<style>body{padding-bottom:64px}</style><a class="wa" href="https://wa.me/8801322964553?text=Hi%20Najmul%2C%20I%20found%20your%20website%20and%20need%20help%20with%20SEO." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" style="position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:8px;background:#25D366;color:#fff;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:15px;padding:12px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.32A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .78.8-2.92-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.3-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.66.3-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.12.16 1.73 2.64 4.2 3.7 1.57.68 2.18.73 2.97.62.48-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.16-.48-.28z"/></svg><span>WhatsApp</span></a>
+<script>
+(function () {
+  var d = document.documentElement;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  document.querySelectorAll('header').forEach(function (h) {
+    var nav = h.querySelector('nav'); if (!nav) return;
+    var b = document.createElement('button'); b.className = 'navbtn'; b.type = 'button';
+    b.setAttribute('aria-label', 'Menu'); b.setAttribute('aria-expanded', 'false'); b.innerHTML = '<i></i>';
+    h.insertBefore(b, nav);
+    b.addEventListener('click', function () { var o = h.classList.toggle('open'); b.setAttribute('aria-expanded', o ? 'true' : 'false'); });
+  });
+  // page transition on internal links
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || a.target === '_blank' || reduce) return;
+    var u = new URL(a.href, location.href);
+    if (u.origin !== location.origin || (u.pathname === location.pathname && u.hash)) return;
+    if (u.href === location.href) return;
+    e.preventDefault(); d.classList.add('leaving');
+    setTimeout(function () { location.href = a.href; }, 230);
+  });
+  window.addEventListener('pageshow', function () { d.classList.remove('leaving'); });
+  if (reduce) return;
+
+  // hero extras
+  var hero = document.querySelector('div[style*="1200px 600px"]');
+  if (hero) {
+    var au = document.createElement('div'); au.className = 'aurora'; hero.insertBefore(au, hero.firstChild);
+    var sp = document.createElement('div'); sp.className = 'spot'; hero.insertBefore(sp, hero.children[1]);
+    hero.addEventListener('mousemove', function (e) {
+      var r = hero.getBoundingClientRect();
+      sp.style.setProperty('--mx', (e.clientX - r.left) + 'px'); sp.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+    var ring = hero.querySelector('.ring');
+    var pt = ring && ring.parentElement;
+    if (pt && window.matchMedia('(hover: hover)').matches) {
+      pt.classList.add('tilt');
+      hero.addEventListener('mousemove', function (e) {
+        var r = pt.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        pt.style.transform = 'perspective(900px) rotateY(' + (x * 10).toFixed(2) + 'deg) rotateX(' + (-y * 10).toFixed(2) + 'deg)';
+      });
+      hero.addEventListener('mouseleave', function () { pt.style.transform = ''; });
+    }
+    var rot = hero.querySelector('.rotin'); if (rot) rot.classList.add('hl');
+  }
+
+  // scroll reveal
+  if (!('IntersectionObserver' in window)) return;
+  var secs = Array.prototype.slice.call(document.querySelectorAll('section')).filter(function (s) { return !(hero && hero.contains(s)); });
+  var targets = [], scrub = [];
+  secs.forEach(function (s) {
+    Array.prototype.forEach.call(s.children, function (c) { scrub.push(c); });
+    var cards = s.querySelectorAll('.lift, .dlift');
+    Array.prototype.forEach.call(cards, function (c, i) { targets.push([c, (i % 6) * 0.09, '', false]); });
+  });
+
+  // scroll-linked (scrubbed) motion
+  var vh = window.innerHeight; window.addEventListener('resize', function () { vh = window.innerHeight; });
+  var heroSec = hero && hero.querySelector('section');
+  var hl = heroSec && heroSec.children[0], hr = heroSec && heroSec.children[1];
+  var aur = hero && hero.querySelector('.aurora');
+  var h2s = document.querySelectorAll('section h2');
+  var topBtn = document.createElement('button'); topBtn.type = 'button'; topBtn.className = 'totop'; topBtn.setAttribute('aria-label', 'Back to top');
+  topBtn.innerHTML = '<svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" fill="none" stroke="#26304A" stroke-width="3"/><circle class="pr" cx="22" cy="22" r="19" fill="none" stroke="url(#tg)" stroke-width="3" stroke-linecap="round" stroke-dasharray="119.4" stroke-dashoffset="119.4" transform="rotate(-90 22 22)"/><defs><linearGradient id="tg"><stop offset="0" stop-color="#4F6BFF"/><stop offset="1" stop-color="#22D3B7"/></linearGradient></defs><path d="M16 25l6-6 6 6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  document.body.appendChild(topBtn);
+  topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  var pr = topBtn.querySelector('.pr');
+  h2s.forEach(function (h) { var o = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { h.classList.add('h2in'); o.disconnect(); } }, { threshold: 0.6 }); o.observe(h); });
+  var ticking = false;
+  function frame() {
+    ticking = false;
+    var y = window.scrollY || 0;
+    if (hl && y < vh * 1.4) {
+      var f = Math.min(1, y / (vh * 0.9));
+      hl.style.transform = 'translateY(' + (y * 0.18).toFixed(1) + 'px)'; hl.style.opacity = (1 - f * 0.85).toFixed(3);
+      hr.style.transform = 'translateY(' + (y * -0.10).toFixed(1) + 'px) scale(' + (1 - f * 0.12).toFixed(3) + ')'; hr.style.opacity = (1 - f * 0.7).toFixed(3);
+      if (aur) aur.style.translate = '0 ' + (y * 0.25).toFixed(1) + 'px';
+    }
+    for (var i = 0; i < scrub.length; i++) {
+      var el = scrub[i], r = el.getBoundingClientRect();
+      if (!r.height) continue;
+      var p = (vh * 0.96 - r.top) / (vh * 0.42); p = p < 0 ? 0 : p > 1 ? 1 : p;
+      if (p >= 1) { if (el._s !== 1) { el.style.transform = ''; el.style.opacity = ''; el.style.filter = ''; el._s = 1; } continue; }
+      el._s = 0; var e = 1 - Math.pow(1 - p, 3);
+      el.style.opacity = e.toFixed(3);
+      el.style.transform = 'translateY(' + ((1 - e) * 70).toFixed(1) + 'px) scale(' + (0.93 + 0.07 * e).toFixed(4) + ')';
+      el.style.filter = p < 1 ? 'blur(' + ((1 - e) * 6).toFixed(1) + 'px)' : '';
+    }
+    var max = document.documentElement.scrollHeight - vh;
+    if (pr) pr.style.strokeDashoffset = (119.4 * (1 - (max > 0 ? Math.min(1, y / max) : 0))).toFixed(1);
+    topBtn.classList.toggle('show', y > 700);
+  }
+  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }
+  window.addEventListener('scroll', onScroll, { passive: true }); window.addEventListener('resize', onScroll); frame();
+  var seen = new Set();
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      io.unobserve(en.target);
+      var t = en.target;
+      t.classList.add('in');
+      setTimeout(function () { t.classList.remove('rv', 'in', 'rl', 'rr'); t.style.removeProperty('--d'); }, 1500);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  targets.forEach(function (x) {
+    var el = x[0]; if (seen.has(el)) return; seen.add(el);
+    el.classList.add('rv'); if (x[3]) el.classList.add(x[2]);
+    if (x[1]) el.style.setProperty('--d', x[1] + 's');
+    io.observe(el);
+  });
+})();
+</script>
+</body>
 </html>
